@@ -1,5 +1,5 @@
 # Triton CUDA Tile IR Backend
-This incubator repo adds the CUDA Tile IR backend to Triton. Users can enable the CUDA Tile IR backend by setting the environment variable `ENABLE_TILE=1`. This branch uses Triton 3.9, public CUDA Tile IR v13.5.0 sources, and matching 13.5.37 compiler and runtime components. Set `ENABLE_TILE=1` before importing Triton.
+This incubator repo adds the CUDA Tile IR backend to Triton. Users can enable the CUDA Tile IR backend by setting the environment variable `ENABLE_TILE=1`. This branch uses Triton 3.9, public CUDA Tile IR v13.5.1 sources, and matching 13.5.79 compiler and runtime components. Set `ENABLE_TILE=1` before importing Triton.
 
 ## Getting Started
 
@@ -70,7 +70,7 @@ Potential future solutions (to be discussed):
 ## CUDA Tile IR in CUDA 13.5
 This release is validated on Blackwell (B200). Availability of individual operations also depends on the GPU architecture.
 ### Dependency
-Triton CUDA Tile IR backend depends on `bin/tileiras`, `bin/ptxas`, and `nvvm/lib64/libnvvm.so` from CUDA 13.5 (13.5.37).
+Triton CUDA Tile IR backend depends on `bin/tileiras`, `bin/ptxas`, and `nvvm/lib64/libnvvm.so` from CUDA 13.5.1 (13.5.79).
 Triton CUDA Tile IR backend also depends on the [CUDA Tile IR dialect](https://github.com/NVIDIA/cuda-tile).
 
 ### Auto Tune
